@@ -1,0 +1,89 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.content {
+  text-align: center;
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+.errorCode {
+  font-size: 8rem;
+  font-weight: 900;
+  color: #f39c12;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.message {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.homeButton, .moviesButton {
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.homeButton {
+  background-color: #0f3460;
+  color: white;
+}
+
+.homeButton:hover {
+  background-color: #1a1a2e;
+  transform: translateY(-2px);
+}
+
+.moviesButton {
+  background-color: #27ae60;
+  color: white;
+}
+
+.moviesButton:hover {
+  background-color: #229954;
+  transform: translateY(-2px);
+}
+
+.funMessage {
+  border-top: 2px solid #f0f0f0;
+  padding-top: 20px;
+}
+
+.funMessage p {
+  color: #888;
+  font-style: italic;
+  margin: 0;
+  font-size: 1rem;
+}

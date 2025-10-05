@@ -1,0 +1,100 @@
+.container {
+  margin-top: 40px;
+}
+
+.title {
+  color: #1a1a2e;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reviewCard {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-left: 4px solid #0f3460;
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.authorInfo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.authorName {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.rating {
+  background-color: #f39c12;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.date {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.reviewContent {
+  line-height: 1.6;
+}
+
+.reviewText {
+  color: #333;
+  margin: 0 0 15px 0;
+  font-size: 1rem;
+}
+
+.readMore {
+  color: #0f3460;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.readMore:hover {
+  color: #1a1a2e;
+  text-decoration: underline;
+}
+
+.loading, .error, .noReviews {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.2rem;
+  border-radius: 8px;
+}
+
+.error {
+  color: #c33;
+  background-color: #fee;
+}
+
+.noReviews {
+  color: #666;
+  background-color: #f8f9fa;
+}

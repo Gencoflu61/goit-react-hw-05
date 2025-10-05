@@ -1,0 +1,85 @@
+.container {
+  margin-top: 40px;
+}
+
+.title {
+  color: #1a1a2e;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.castGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.actorCard {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.actorCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.actorImage {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.actorInfo {
+  padding: 15px;
+}
+
+.actorName {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #1a1a2e;
+  line-height: 1.3;
+}
+
+.character {
+  color: #666;
+  margin: 0 0 5px 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.department {
+  color: #888;
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.loading, .error, .noCast {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.2rem;
+  border-radius: 8px;
+}
+
+.error {
+  color: #c33;
+  background-color: #fee;
+}
+
+.noCast {
+  color: #666;
+  background-color: #f8f9fa;
+}
